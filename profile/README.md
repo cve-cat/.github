@@ -13,6 +13,11 @@ sightings, and more. Explore the [site](https://cve.cat/), learn about its
 
 ## Tools
 
+- [cvecat-cli](https://github.com/cve-cat/cvecat-cli) is the CLI implementation
+  for interacting with cve.cat outside of the browser. Automatable at the shell,
+  provides all the same data but in a complete package that can be readily
+  folded into scheduled jobs, alerting, pipelines, system auditing, or just to
+  have handy.
 - [Signals by cve.cat](https://github.com/cve-cat/signals-action) is a GitHub
   Action that matches scanner findings against exploitation signals and
   reports vulnerabilities that meet your criteria.
